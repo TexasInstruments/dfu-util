@@ -197,7 +197,7 @@ get_status:
 	case DFU_STATE_dfuMANIFEST:
 		/* some devices (e.g. TAS1020b) need some time before we
 		 * can obtain the status */
-		milli_sleep(1000);
+		milli_sleep(500); /* reduced timeout else ROM reset of USB occurs before status is read */
 		goto get_status;
 		break;
 	case DFU_STATE_dfuMANIFEST_WAIT_RST:

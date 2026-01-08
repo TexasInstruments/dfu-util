@@ -33,7 +33,7 @@
 #include "dfu.h"
 #include "quirks.h"
 
-static int dfu_timeout = 5000;  /* 5 seconds - default */
+static int dfu_timeout = 45000;  /* 5 seconds - default, increased to 45 seconds to support transfer for larger appimages */
 
 /*
  *  DFU_DETACH Request (DFU Spec 1.0, Section 5.1)
